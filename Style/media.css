@@ -1,0 +1,264 @@
+
+@media(max-width:1480px){ 
+    .info__img{ width: 400px; } 
+    .info__text, 
+    .info__textss{ width: 550px; font-size: 22px; } 
+}
+
+@media(max-width:1000px){
+
+    .Portfolio{
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+        padding: 40px 0;
+    }
+
+    .info__box{
+        gap: 30px;
+    }
+
+    .nav__list{
+         gap: 20px;
+          flex-wrap: wrap; 
+        } 
+        .nav__link{ 
+            font-size: 20px; 
+        }
+       
+
+    .info__img{
+        width: 320px;
+    }
+
+    .info__text,
+    .info__textss{
+        width: 100%;
+    }
+
+    .dreams__section{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .dreams__card,
+    .interests__card{
+        width: 90%;
+    }
+
+    .footer__box{
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+
+}
+
+@media(max-width:900px){
+
+    .nav__list{
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .nav__link{
+        font-size: 18px;
+    }
+
+    .Portfolio{
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 0;
+    }
+
+    .info__img{
+        width: 280px;
+    }
+
+    .nav__list{
+        flex-direction: row;
+        justify-content: center;
+        gap: 18px;
+        flex-wrap: wrap;
+    } 
+    .nav__link{
+         font-size: 19px;
+     } 
+     .nav__link span{
+         padding: 18px 10px;
+     }
+
+    .info__box{
+        gap: 25px;
+    }
+
+    .info__box h1{
+        font-size: 35px;
+    }
+
+    .info__texts,
+    .info__textss,
+    .info__text{
+        font-size: 18px;
+        width: 100%;
+    }
+
+    .dreams__title{
+        font-size: 30px;
+    }
+
+    .dreams__card,
+    .interests__card{
+        width: 100%;
+    }
+
+    .footer__box{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .web{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:700px){
+
+    .nav__list{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav__link span{
+        padding: 15px;
+    }
+
+    .nav__list{
+        flex-direction: row;
+        justify-content: center;
+        gap: 15px;
+    } 
+    .nav__link{ 
+        font-size: 18px;
+     }
+    .nav__link span{
+         padding: 15px 10px; 
+    }
+
+    .info__box h1{
+        font-size: 28px;
+    }
+
+    .info__texts,
+    .info__textss,
+    .info__text{
+        font-size: 16px;
+    }
+
+    .dreams__title{
+        font-size: 25px;
+    }
+
+    .dreams__card,
+    .interests__card{
+        padding: 20px;
+    }
+
+    .web{
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+
+@media(max-width:500px){
+
+    .info__img{
+        width: 220px;
+    }
+
+    .info__box h1{
+        font-size: 22px;
+    }
+
+    .info__texts,
+    .info__textss,
+    .info__text{
+        font-size: 14px;
+    }
+
+
+    .nav__list{
+        gap: 10px;
+         } 
+    .nav__link{
+        font-size: 15px;
+         } 
+    .nav__link span{
+        padding: 10px 5px; 
+    }
+
+    .dreams__card__title,
+    .interests__card__title{
+        font-size: 24px;
+    }
+
+    .dreams__card__text,
+    .interests__card__text{
+        font-size: 14px;
+    }
+
+    .footer{
+        padding: 30px 15px;
+    }
+
+}
+
+
+
+@media(max-width:300px){
+
+    .info__img{
+        width: 150px;
+    }
+
+    .info__box h1{
+        font-size: 18px;
+    }
+
+    .nav__list{ 
+        gap: 5px;
+     } 
+    .nav__link{
+         font-size: 12px;
+         } 
+     .nav__link span{
+      padding: 8px 3px; 
+    }
+
+    .nav__link{
+        font-size: 14px;
+    }
+
+    .dreams__title{
+        font-size: 18px;
+    }
+
+    .dreams__card,
+    .interests__card{
+        padding: 10px;
+    }
+
+    .skill{
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .web a{
+        font-size: 12px;
+        padding: 8px;
+    }
+
+}
